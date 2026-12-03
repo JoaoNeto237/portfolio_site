@@ -4,7 +4,7 @@ import barbearia from '../../imagens/barbearia.jpg';
 import offstyle from '../../imagens/offstyle.jpg';
 import landingPage from '../../imagens/landingPage.png';
 import premiumChoices from '../../imagens/premiumChoices.jpg';
-import sistema from '../../imagens/sistema.jpeg';
+import sistema from '../../imagens/projeto-gestao-estoque.webp';
 import sanduicheria from '../../imagens/sanduicheria.jpg';
 import imgBotPizza from '../../imagens/imgBotPizza.jpg';
 import imgGerenciadorEmails from '../../imagens/imgGerenciaEmail.jpg';
