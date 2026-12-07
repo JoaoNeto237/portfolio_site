@@ -72,8 +72,24 @@
     flex-grow: 1;
 }
 
-.buttonProjeto {
+.botoesProjeto {
     margin-top: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.avisoProjeto {
+    margin: auto 0 0;
+    padding: 12px;
+    border: 1px dashed #555;
+    border-radius: 50px;
+    color: #aaa;
+    font-size: 0.85em;
+    letter-spacing: 0.02em;
+}
+
+.buttonProjeto {
+    flex: 1;
     color: #fff;
     width: 100%;
     padding: 12px;
