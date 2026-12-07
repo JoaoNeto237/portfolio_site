@@ -4,7 +4,6 @@ import barbearia from '../../imagens/barbearia.jpg';
 import offstyle from '../../imagens/offstyle.jpg';
 import landingPage from '../../imagens/landingPage.png';
 import premiumChoices from '../../imagens/premiumChoices.jpg';
-import sistema from '../../imagens/projeto-gestao-estoque.webp';
 import sanduicheria from '../../imagens/sanduicheria.jpg';
 import imgBotPizza from '../../imagens/imgBotPizza.jpg';
 import imgGerenciadorEmails from '../../imagens/imgGerenciaEmail.jpg';
@@ -155,15 +154,6 @@ function Projetos() {
                         <h3 className={styles.projetoTitulo}>Agente de Atendimento</h3>
                         <p className={styles.projetoDescricao}>Agente conversacional inteligente que gerencia pedidos e interage com clientes seguindo regras de negócio reais.</p>
                         <button onClick={()=> acessarProjeto('https://pizza-bot-frontend.vercel.app/')} className={styles.buttonProjeto}>Acessar Projeto</button>
-                    </div>
-                </div>
-
-                <div className={`${styles.projetos} reveal`}>
-                    <img className={styles.imgProjetos} src={sistema} alt="Controle de Estoque" />
-                    <div className={styles.projetoInfo}>
-                        <h3 className={styles.projetoTitulo}>Gestão de Estoque</h3>
-                        <p className={styles.projetoDescricao}>Sistema para monitoramento de insumos e vendas, focado na redução de desperdícios e automação de reposição.</p>
-                        <button onClick={alertaFunction} className={styles.buttonProjeto}>Indisponível</button>
                     </div>
                 </div>
 
